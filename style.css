@@ -1,0 +1,36 @@
+body {
+  background: #f8f9fa;
+}
+
+.main-box {
+  width: 100%;
+  max-width: 420px;
+}
+
+@media (max-width: 576px) {
+  input, button {
+    font-size: 16px;
+  }
+}
+body {
+  background: #f8f9fa;
+  font-family: Arial, sans-serif;
+}
+
+.main-box {
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+input::placeholder {
+  font-size: 0.9rem;
+}
+
+.nav-tabs .nav-link.active {
+  font-weight: bold;
+}
+
+.btn {
+  border-radius: 50px;
+}
+

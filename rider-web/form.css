@@ -1,0 +1,45 @@
+body-1 {
+  background: #f8f9fa;
+  font-family: Arial, sans-serif;
+}
+
+.main-box {
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+input::placeholder {
+  font-size: 0.9rem;
+}
+
+.nav-tabs .nav-link.active {
+  font-weight: bold;
+}
+
+.btn {
+  border-radius: 50px;
+}
+
+/* Watermark behind all content */
+body::before {
+    content: "";
+    position: fixed;           /* stay in place when scrolling */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('uploads1/logo.jpeg') repeat;
+    background-size: 900px auto; /* size for each tile */
+    opacity: 0.05;            /* faint watermark */
+    z-index: -1;              /* behind all Bootstrap elements */
+    pointer-events: none;     /* clicks pass through */
+     background-repeat:no-repeat;
+     background-position: center;
+}
+
+/* Ensure main container is transparent */
+.container {
+    background: transparent;
+}
+
+
